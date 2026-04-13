@@ -1,0 +1,11 @@
+import {drizzleConfig} from 'drizzle-kit'
+import 'dotenv/config';
+
+export default defineConfig({
+    schema: './db/schema.js',
+    out: './db/migrations',
+    driver: 'pg',
+    dbCredentials: {
+        url: process.env.DATABASE_URL,
+    },
+});
