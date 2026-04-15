@@ -8,6 +8,4 @@ export default defineConfig({
   dbCredentials: {
     url: process.env.DATABASE_URL,
   },
-  verbose: true, // Tambahkan ini agar kamu bisa melihat detail prosesnya
-  strict: true,
 });
